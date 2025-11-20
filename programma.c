@@ -1,5 +1,5 @@
 #include <stdio.h>
 main ()
 {
-printf("Hello World /n Tedone Davide 5dit");
+printf("Hello World Tedone Davide 5dit");
 }
